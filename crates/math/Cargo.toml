@@ -1,0 +1,6 @@
+[package]
+name = "barebones-math"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
